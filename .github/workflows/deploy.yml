@@ -26,7 +26,7 @@ jobs:
     - name: Get GKE credentials
       env:
         CLOUDSDK_CONTAINER_USE_APPLICATION_DEFAULT_CREDENTIALS: true
-      run: gcloud container clusters get-credentials imat-td-2026-202302063 --zone europe-west4-a
+      run: gcloud container clusters get-credentials alalcazar-td2026 --zone europe-west4-a
 
     - name: Configure Docker
       run: gcloud auth configure-docker gcr.io
